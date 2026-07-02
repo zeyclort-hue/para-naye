@@ -1,0 +1,16 @@
+Para usar "Amor de mis amores" como cancion de fondo:
+
+1. Consigue tu archivo de audio de forma legal.
+2. Renombralo exactamente como:
+
+   amor-de-mis-amores.mp3
+
+3. Ponlo en esta carpeta:
+
+   assets/audio/
+
+Despues de poner ese archivo, vuelve a generar naye-page-universal.html
+para que la cancion quede incrustada en el HTML unico.
+
+Si el archivo no esta incrustado, la pagina usa una musica suave generada
+localmente como respaldo.

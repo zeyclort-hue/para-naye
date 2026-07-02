@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Para Naye</title>
+    <link rel="stylesheet" href="styles.css?v=20260701-palazos-cancion">
+  </head>
+  <body>
+    <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false">
+      Música apagada
+    </button>
+
+    <main class="letter-shell" id="letterShell">
+      <div class="paper-corner paper-corner-top secret-trigger" data-secret="corner" aria-hidden="true"></div>
+      <div class="inkblot inkblot-left secret-trigger" data-secret="ink" aria-hidden="true"></div>
+      <div class="inkblot inkblot-right secret-trigger" data-secret="ink" aria-hidden="true"></div>
+
+      <section class="chapter cover is-visible" id="cover" data-chapter="cover">
+        <div class="cover-flap" aria-hidden="true"></div>
+        <div class="pressed-flower pressed-flower-a secret-trigger" data-secret="lily" aria-hidden="true"></div>
+        <div class="ladybug secret-trigger" data-secret="ladybug" aria-label="Carta escondida"></div>
+        <img class="sticker sticker-snoopy secret-trigger" src="assets/stickers/snoopy-placeholder.svg" alt="Sticker local de Snoopy" data-secret="sticker">
+        <img class="sticker sticker-kirby secret-trigger" src="assets/stickers/kirby-placeholder.svg" alt="Sticker local de Kirby" data-secret="sticker">
+        <img class="sticker sticker-monchhichi secret-trigger" src="assets/stickers/monchhichi-placeholder.svg" alt="Sticker local de Monchhichi" data-secret="sticker">
+
+        <div class="chapter-inner cover-card">
+          <p class="eyebrow">Nueve meses después</p>
+          <h1>Para Naye</h1>
+          <p class="letter-text">
+            Hay cartas que no se escriben de golpe.<br>
+            A veces tardan nueve meses en encontrar la forma correcta de decir:<br>
+            gracias por existir en mi historia.
+          </p>
+          <button class="letter-button" type="button" data-next="intro">Abrir la carta</button>
+        </div>
+      </section>
+
+      <section class="chapter" id="intro" data-chapter="intro">
+        <div class="chapter-inner">
+          <span class="paper-tape tape-left" aria-hidden="true"></span>
+          <span class="hand-heart heart-one secret-trigger" data-secret="star" aria-hidden="true"></span>
+          <p class="eyebrow">Introducción</p>
+          <p class="letter-text ink-reveal">
+            Hace nueve meses comenzó algo que no supe nombrar.<br>
+            Llegaste como llegan las cosas bonitas:<br>
+            sin hacer ruido,<br>
+            sin pedir permiso,<br>
+            pero quedándote en lugares de mí<br>
+            donde casi nadie había llegado.
+          </p>
+          <button class="letter-button" type="button" data-next="first-detail">Seguir leyendo</button>
+        </div>
+      </section>
+
+      <section class="chapter" id="first-detail" data-chapter="first-detail">
+        <div class="chapter-inner split-note">
+          <div>
+            <p class="eyebrow">El primer detalle</p>
+            <p class="letter-text ink-reveal">
+              Una vez intenté hacerte una página.<br>
+              No era perfecta.<br>
+              Tal vez ni siquiera sabía cómo acomodar todo lo que sentía.
+            </p>
+            <p class="letter-text ink-reveal delay-one">
+              Pero era mi manera torpe y sincera de decirte:<br>
+              quiero regalarte algo que puedas recorrer,<br>
+              no solo leer.
+            </p>
+            <p class="letter-text ink-reveal delay-two">
+              Hoy, nueve meses después,<br>
+              vuelvo a ese primer detalle.<br><br>
+              Pero esta vez lo hago mejor.<br>
+              No porque antes no valiera,<br>
+              sino porque ahora hay más historia,<br>
+              más recuerdos,<br>
+              más verdad<br>
+              y más corazón.
+            </p>
+            <button class="letter-button" type="button" data-next="timeline">Entrar a nuestra historia</button>
+          </div>
+          <figure class="photo-polaroid tilt-right">
+            <img src="assets/photos/naye-02-cafe.jpg" alt="Naye en un cafe rodeada de plantas">
+            <figcaption>un detalle guardado</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="chapter chapter-wide" id="timeline" data-chapter="timeline">
+        <div class="chapter-inner">
+          <p class="eyebrow">Línea del tiempo</p>
+          <h2>Nueve meses en pequeños capítulos</h2>
+          <div class="timeline-list" id="timelineList"></div>
+          <button class="letter-button soft-locked" id="timelineContinue" type="button" data-next="nace" disabled>
+            Seguir con lo que me nace
+          </button>
+        </div>
+      </section>
+
+      <section class="chapter" id="nace" data-chapter="nace">
+        <div class="chapter-inner">
+          <span class="paper-tape tape-right" aria-hidden="true"></span>
+          <div class="pressed-flower pressed-flower-b secret-trigger" data-secret="lily" aria-hidden="true"></div>
+          <p class="eyebrow">Lo que me nace contigo</p>
+          <p class="letter-text ink-reveal">
+            Yo casi nunca pregunto.<br>
+            A veces por pena.<br>
+            A veces porque siento que no sé lo suficiente.<br>
+            A veces porque me cuesta poner atención cuando el mundo habla demasiado rápido.
+          </p>
+          <p class="letter-text ink-reveal delay-one">
+            Pero contigo no me pasa igual.
+          </p>
+          <p class="letter-text ink-reveal delay-two">
+            Contigo me nace detenerme.<br>
+            Me nace escuchar.<br>
+            Me nace preguntar.<br>
+            Me nace aprender hasta de los bichitos que aparecen en una foto.
+          </p>
+          <p class="letter-text ink-reveal delay-three">
+            No porque entienda todo.<br>
+            Sino porque quiero entenderlo contigo.<br><br>
+            Porque cuando hablas de algo que te gusta,<br>
+            siento que el mundo se vuelve un poco más bonito<br>
+            si lo miro desde tus ojos.
+          </p>
+          <button class="letter-button" type="button" data-next="memories">Abrir los recuerdos</button>
+        </div>
+      </section>
+
+      <section class="chapter chapter-wide" id="memories" data-chapter="memories">
+        <div class="chapter-inner">
+          <p class="eyebrow">Recuerdos</p>
+          <h2>Papelitos guardados dentro de la carta</h2>
+          <div class="memory-grid" id="memoryGrid"></div>
+          <button class="letter-button" type="button" data-next="garden">Ir al jardin</button>
+        </div>
+      </section>
+
+      <section class="chapter chapter-wide" id="garden" data-chapter="garden">
+        <div class="chapter-inner">
+          <p class="eyebrow">Jardín de lirios</p>
+          <h2>Lirios rosas y blancos</h2>
+          <div class="lily-garden" id="lilyGarden"></div>
+          <p class="garden-note" id="gardenNote">Cada lirio guarda una frase pequena.</p>
+          <button class="letter-button" type="button" data-next="album">Abrir el album</button>
+        </div>
+      </section>
+
+      <section class="chapter chapter-wide" id="album" data-chapter="album">
+        <div class="chapter-inner">
+          <p class="eyebrow">Álbum guardado</p>
+          <h2>Fotos entre flores, cinta y papel viejo</h2>
+          <div class="album-layout">
+            <figure class="featured-photo" id="featuredPhoto">
+              <img src="assets/photos/naye-12-beach-smile.jpg" alt="Foto destacada de Naye">
+              <figcaption>una foto esperando ser abierta</figcaption>
+            </figure>
+            <div class="photo-strip" id="photoStrip"></div>
+          </div>
+          <button class="letter-button" type="button" data-next="deck">Abrir el mazo de Naye</button>
+        </div>
+      </section>
+
+      <section class="chapter chapter-wide" id="deck" data-chapter="deck">
+        <div class="chapter-inner naye-deck-paper">
+          <p class="eyebrow">El Mazo de Naye</p>
+          <h2>El Mazo de Naye</h2>
+          <div class="naye-deck-intro">
+            <p>Hay personas que llegan sin hacer ruido y aun así cambian todo.</p>
+            <p>Tú llegaste así.</p>
+            <p>Entre mensajes, risas, detalles y días que poco a poco se volvieron hogar.</p>
+            <p>Hice este mazo porque una sola carta nunca iba a ser suficiente para decirte cuánto te quiero, cuánto te admiro y cuánto significas para mí.</p>
+          </div>
+
+          <div class="naye-deck-stage">
+            <button class="naye-deck-pile" id="nayeDeckPile" type="button" aria-label="Sacar una carta del mazo">
+              <span class="naye-deck-card naye-deck-card-back back-one"></span>
+              <span class="naye-deck-card naye-deck-card-back back-two"></span>
+              <span class="naye-deck-card naye-deck-card-back back-three">
+                <span class="naye-deck-emblem">NAYE</span>
+              </span>
+              <span class="naye-deck-count" id="nayeDeckCount">100</span>
+            </button>
+
+            <article class="naye-card-detail is-empty" id="nayeActiveCard" aria-live="polite">
+              <div class="naye-empty-card">
+                <span>N</span>
+                <p>El mazo está esperando el primer toque.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="naye-card-album-wrap">
+            <div class="section-heading">
+              <p class="eyebrow">Álbum</p>
+              <h3>Cartas abiertas</h3>
+              <p class="naye-deck-progress" id="nayeDeckProgress">0 de 100 cartas guardadas</p>
+            </div>
+            <div class="naye-card-album" id="nayeCardAlbum" aria-label="Álbum de cartas de Naye"></div>
+          </div>
+
+          <button class="letter-button" type="button" data-next="crossword">Resolver el crucigrama</button>
+        </div>
+      </section>
+
+      <section class="chapter chapter-wide" id="crossword" data-chapter="crossword">
+        <div class="chapter-inner crossword-paper">
+          <span class="hand-star secret-trigger" data-secret="star" aria-hidden="true"></span>
+          <div class="ladybug ladybug-small secret-trigger" data-secret="ladybug" aria-label="Carta escondida"></div>
+          <p class="eyebrow">Crucigrama para Naye</p>
+          <h2>Crucigrama para Naye</h2>
+          <p class="crossword-intro">
+            Resuelve cada pista y descubre los mensajes escondidos.
+            A veces, lo que el corazón quiere decir también se esconde entre letras.
+          </p>
+          <div class="crossword-layout">
+            <div class="crossword-board-wrap">
+              <div class="crossword-board" id="crosswordBoard" aria-label="Crucigrama interactivo"></div>
+              <div class="crossword-actions">
+                <button class="small-button" type="button" id="checkCrossword">Revisar respuestas</button>
+                <button class="small-button" type="button" id="hintCrossword">Revelar una letra</button>
+                <button class="small-button" type="button" id="resetCrossword">Reiniciar</button>
+              </div>
+              <p class="crossword-side-note">
+                Hay dos mensajes escondidos: uno en vertical y otro en horizontal.
+              </p>
+              <p class="crossword-status" id="crosswordStatus"></p>
+            </div>
+            <div class="clue-panel">
+              <div>
+                <h3>Horizontales</h3>
+                <ol id="acrossClues"></ol>
+              </div>
+              <div>
+                <h3>Verticales</h3>
+                <ol id="downClues"></ol>
+              </div>
+            </div>
+          </div>
+          <div class="hidden-message-area">
+            <div class="hidden-box">
+              <span>Mensaje vertical:</span>
+              <div class="message-slots" id="verticalMessage"></div>
+            </div>
+            <div class="hidden-box">
+              <span>Mensaje horizontal:</span>
+              <div class="message-slots" id="horizontalMessage"></div>
+            </div>
+          </div>
+          <p class="solved-note" id="solvedNote">
+            Lo resolviste.<br>
+            A veces las palabras más bonitas estaban escondidas entre las pequeñas cosas.
+          </p>
+          <p class="sticky-thanks">Gracias por ser tú, por hacer que todo valga la pena.</p>
+          <button class="letter-button" type="button" data-next="closing">Llegar al cierre</button>
+        </div>
+      </section>
+
+      <section class="chapter" id="closing" data-chapter="closing">
+        <div class="chapter-inner closing-card">
+          <span class="paper-tape tape-left" aria-hidden="true"></span>
+          <figure class="photo-polaroid tilt-left">
+            <img src="assets/photos/naye-21-portrait.jpg" alt="Retrato de Naye">
+            <figcaption>para guardar</figcaption>
+          </figure>
+          <p class="eyebrow">Cierre</p>
+          <p class="letter-text ink-reveal">
+            No hice esta página para pedirte algo.<br>
+            La hice porque el primer detalle que quise hacerte merecía volver a nacer de una forma más bonita.
+          </p>
+          <p class="letter-text ink-reveal delay-one">
+            Porque nueve meses después,<br>
+            con todo lo que fue,<br>
+            lo que dolió,<br>
+            lo que sanó<br>
+            y lo que todavía guardo con cariño,<br>
+            sigo pensando que hay personas que merecen saber<br>
+            lo importantes que fueron en la vida de alguien.
+          </p>
+          <p class="letter-text ink-reveal delay-two">
+            Y tú, Naye,<br>
+            has sido una de esas personas para mí.
+          </p>
+          <button class="letter-button" type="button" id="saveLetter">Guardar esta carta</button>
+          <p class="saved-message" id="savedMessage"></p>
+          <p class="final-love-note" id="finalLoveNote" hidden>
+            Oficialmente somos papás: ya duramos lo mismo que un embarazo.
+            Vamos por ese aniversario. Te amo.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <div class="secret-modal" id="secretModal" role="dialog" aria-modal="true" aria-labelledby="secretTitle" hidden>
+      <div class="secret-paper">
+        <button class="modal-close" type="button" id="closeSecret" aria-label="Cerrar carta escondida">Cerrar</button>
+        <p class="eyebrow" id="secretTitle">Carta escondida</p>
+        <p class="letter-text" id="secretText"></p>
+      </div>
+    </div>
+
+    <script type="application/json" id="nayeDeckCardsData">[{"number":1,"letter":"N","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Calma","title":"No se apaga","message":"No se apaga lo bonito que siento cuando recuerdo la forma en que llegaste a mis días."},{"number":2,"letter":"A","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Admiración","title":"Agradezco tu forma","message":"Agradezco tu forma de existir, incluso cuando no intentas iluminar nada y aún así lo haces."},{"number":3,"letter":"Y","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Recuerdo","title":"Y aunque pase","message":"Y aunque pase el tiempo, hay recuerdos que no envejecen porque nacieron con cariño."},{"number":4,"letter":"E","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Hogar","title":"Eres calma","message":"Eres calma en lugares donde antes solo habia ruido, y eso no se olvida fácil."},{"number":5,"letter":"N","rarity":"Rara","rarityIcon":"💙","rarityClass":"rare","category":"Risa","title":"Nunca fue ruido","message":"Nunca fuiste ruido para mi; fuiste esa calma que llega despacio y se queda sin pedir permiso."},{"number":6,"letter":"A","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Cuidado","title":"A veces pienso","message":"A veces pienso que hay personas que llegan para enseñarte a sentir con mas cuidado."},{"number":7,"letter":"Y","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Destino","title":"Y si sonries","message":"Y si sonries, algo en mi se rinde con una facilidad que ya ni intento esconder."},{"number":8,"letter":"E","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Promesa","title":"Eres detalle","message":"Eres detalle, flor, risa y memoria; una mezcla que mi corazón aprendio a reconocer."},{"number":9,"letter":"N","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Calma","title":"No hay prisa","message":"No hay prisa cuando algo se cuida de verdad, y contigo aprendí a mirar mas lento."},{"number":10,"letter":"A","rarity":"Épica","rarityIcon":"💜","rarityClass":"epic","category":"Admiración","title":"A tu ritmo","message":"A tu ritmo aprendí que lo bonito no necesita correr para ser verdadero."},{"number":11,"letter":"Y","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Recuerdo","title":"Y te admiro","message":"Y te admiro por lo que muestras, por lo que cuidas y por todo eso que llevas dentro."},{"number":12,"letter":"E","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Hogar","title":"En ti hay luz","message":"En ti hay luz de esa que no lastima los ojos, solo acompaña."},{"number":13,"letter":"N","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Risa","title":"Nadie igual","message":"Nadie tiene esa mezcla tuya de ternura, risa, misterio y luz que me deja pensando."},{"number":14,"letter":"A","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Cuidado","title":"Admiro tus mundos","message":"Admiro tus mundos internos, tus gustos, tus preguntas y esa manera tuya de emocionarte."},{"number":15,"letter":"Y","rarity":"Rara","rarityIcon":"💙","rarityClass":"rare","category":"Destino","title":"Y vuelve la calma","message":"Y vuelve la calma cuando pienso en las veces que hablar contigo hizo menos ruido el mundo."},{"number":16,"letter":"E","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Promesa","title":"Esa mirada","message":"Esa mirada tuya tiene la culpa de muchas cosas que no digo en voz alta."},{"number":17,"letter":"N","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Calma","title":"No lo sabía","message":"No lo sabía al principio, pero hablar contigo iba a volverse una parte bonita de mi rutina."},{"number":18,"letter":"A","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Admiración","title":"Apareciste suave","message":"Apareciste suave, como una canción bajita, y de pronto ya estabas en mis días."},{"number":19,"letter":"Y","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Recuerdo","title":"Y no era poco","message":"Y no era poco coincidir contigo; fue una de esas cosas que dejan marca suave."},{"number":20,"letter":"E","rarity":"Épica","rarityIcon":"💜","rarityClass":"epic","category":"Hogar","title":"Eres historia","message":"Eres historia en mi vida, no por perfecta, sino por profundamente significativa."},{"number":21,"letter":"N","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Risa","title":"Nace cuidarte","message":"Nace cuidarte incluso en silencio, como si mi corazón supiera donde poner las manos."},{"number":22,"letter":"A","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Cuidado","title":"Aunque calle","message":"Aunque calle algunas cosas, hay ternuras que se me notan cuando se trata de ti."},{"number":23,"letter":"Y","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Destino","title":"Y tus ojos","message":"Y tus ojos tienen esa forma de decir cosas que ninguna carta termina de alcanzar."},{"number":24,"letter":"E","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Promesa","title":"Entonces entiendo","message":"Entonces entiendo que admirarte no fue un accidente, fue una consecuencia de conocerte."},{"number":25,"letter":"N","rarity":"Rara","rarityIcon":"💙","rarityClass":"rare","category":"Calma","title":"No exagero","message":"No exagero cuando digo que hay mensajes tuyos que han cambiado el peso de un dia completo."},{"number":26,"letter":"A","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Admiración","title":"Ahí estas","message":"Ahí estas en detalles pequeños: una flor, una foto, una palabra, una risa guardada."},{"number":27,"letter":"Y","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Recuerdo","title":"Y guardo detalles","message":"Y guardo detalles tuyos como quien guarda flores entre paginas para no perderlas."},{"number":28,"letter":"E","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Hogar","title":"Eres primavera","message":"Eres primavera incluso en días raros, porque algo de ti siempre encuentra como florecer."},{"number":29,"letter":"N","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Risa","title":"Nuestras pausas","message":"Nuestras pausas también dicen algo, porque hasta el silencio contigo puede sentirse acompañado."},{"number":30,"letter":"A","rarity":"Épica","rarityIcon":"💜","rarityClass":"epic","category":"Cuidado","title":"A mi manera","message":"A mi manera quise cuidarte, hacerte sentir especial y darte algo que no fuera común."},{"number":31,"letter":"Y","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Destino","title":"Y me quedo","message":"Y me quedo con lo bonito, con lo aprendido y con la ternura que me dejaste."},{"number":32,"letter":"E","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Promesa","title":"En cada versión","message":"En cada versión tuya encuentro algo que me encanta y me deja sin defensa."},{"number":33,"letter":"N","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Calma","title":"No te imaginas","message":"No te imaginas cuantas veces una cosa pequeña me acordo de ti y me hizo sonreir."},{"number":34,"letter":"A","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Admiración","title":"Al mirarte","message":"Al mirarte entiendo que hay bellezas que no se explican, solo se agradecen."},{"number":35,"letter":"Y","rarity":"Rara","rarityIcon":"💙","rarityClass":"rare","category":"Recuerdo","title":"Y cada dia","message":"Y cada dia que recuerdo algo tuyo entiendo que no todo cariño necesita hacer escandalo."},{"number":36,"letter":"E","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Hogar","title":"Eres mi carta","message":"Eres mi carta favorita de un mazo que invente solo para poder pensarte mejor."},{"number":37,"letter":"N","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Risa","title":"Nada forzado","message":"Nada de lo que siento por ti se siente forzado; todo llega como agua encontrando camino."},{"number":38,"letter":"A","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Cuidado","title":"aprendí contigo","message":"aprendí contigo que escuchar también puede ser una forma muy bonita de querer."},{"number":39,"letter":"Y","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Destino","title":"Y tienes magia","message":"Y tienes magia de la tranquila, de la que no presume y aún así cambia la habitacion."},{"number":40,"letter":"E","rarity":"Épica","rarityIcon":"💜","rarityClass":"epic","category":"Promesa","title":"Entre risas","message":"Entre risas, mensajes y días comunes, te volviste una persona nada común para mi."},{"number":41,"letter":"N","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Calma","title":"No quiero olvidar","message":"No quiero olvidar la forma en que poco a poco te volviste una persona importante para mi."},{"number":42,"letter":"A","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Admiración","title":"aún recuerdo","message":"aún recuerdo cosas que parecian simples y ahora viven como cartas dobladas en mi memoria."},{"number":43,"letter":"Y","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Recuerdo","title":"Y lo confieso","message":"Y lo confieso: hay una parte de mi que se vuelve fácil cuando me miras."},{"number":44,"letter":"E","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Hogar","title":"Eres ternura","message":"Eres ternura sin esfuerzo, de esa que se nota incluso cuando intentas esconderla."},{"number":45,"letter":"N","rarity":"Rara","rarityIcon":"💙","rarityClass":"rare","category":"Risa","title":"Naye en mi mente","message":"Naye en mi mente suena a flor, a carta guardada y a una sonrisa que vuelve sin avisar."},{"number":46,"letter":"A","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Cuidado","title":"A salvo","message":"A salvo se siente mi parte mas suave cuando imagina que puedo hablarte con honestidad."},{"number":47,"letter":"Y","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Destino","title":"Y si preguntas","message":"Y si preguntas por que hice esto, la respuesta es simple: una carta no bastaba."},{"number":48,"letter":"E","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Promesa","title":"En silencio","message":"En silencio también te quise bonito, con respeto, con cuidado y con muchas palabras guardadas."},{"number":49,"letter":"N","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Calma","title":"No era casualidad","message":"No era casualidad que hablar contigo hiciera que el mundo pareciera menos pesado."},{"number":50,"letter":"A","rarity":"Épica","rarityIcon":"💜","rarityClass":"epic","category":"Admiración","title":"Amarte en calma","message":"Amarte en calma no significa sentir poco; significa sentir con cuidado y respeto."},{"number":51,"letter":"Y","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Recuerdo","title":"Y todo florece","message":"Y todo florece un poco cuando pienso en ti con paciencia y sin miedo."},{"number":52,"letter":"E","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Hogar","title":"Eres fuerza","message":"Eres fuerza y suavidad al mismo tiempo, y esa mezcla siempre me ha parecido preciosa."},{"number":53,"letter":"N","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Risa","title":"Ningun dia igual","message":"Ningun dia se siente igual cuando aparece algo tuyo y me recuerda que existes."},{"number":54,"letter":"A","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Cuidado","title":"A veces basta","message":"A veces basta una foto tuya para que el dia se acomode un poquito mejor."},{"number":55,"letter":"Y","rarity":"Rara","rarityIcon":"💙","rarityClass":"rare","category":"Destino","title":"Y tu risa","message":"Y tu risa merece guardarse como una carta rara, de esas que nadie quiere cambiar."},{"number":56,"letter":"E","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Promesa","title":"En tus gustos","message":"En tus gustos hay mundos que me dan ganas de escuchar mas, aprender mas y quedarme mas."},{"number":57,"letter":"N","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Calma","title":"No tengo defensa","message":"No tengo defensa contra tu manera de mirar, de reirte y de convertir lo simple en recuerdo."},{"number":58,"letter":"A","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Admiración","title":"A tu nombre","message":"A tu nombre le caben lirios, tardes, risas y un montón de cosas que no digo fácil."},{"number":59,"letter":"Y","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Recuerdo","title":"Y sigo aqui","message":"Y sigo aqui, tratando de decir con cuidado todo lo que antes no supe acomodar."},{"number":60,"letter":"E","rarity":"Épica","rarityIcon":"💜","rarityClass":"epic","category":"Hogar","title":"Eres distinta","message":"Eres distinta de una forma que no necesito explicar para saber que me importa."},{"number":61,"letter":"N","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Risa","title":"Noble luz","message":"Noble luz es la que dejas en la gente sin darte cuenta, como si fuera natural en ti."},{"number":62,"letter":"A","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Cuidado","title":"Afortunado","message":"Afortunado me siento de haber coincidido contigo, aunque la vida sea rara y cambiante."},{"number":63,"letter":"Y","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Destino","title":"Y de pronto","message":"Y de pronto una conversacion se vuelve refugio, una foto se vuelve hogar, una persona se vuelve historia."},{"number":64,"letter":"E","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Promesa","title":"Elijo recordarte","message":"Elijo recordarte con cariño, incluso en las partes donde la vida no fue sencilla."},{"number":65,"letter":"N","rarity":"Rara","rarityIcon":"💙","rarityClass":"rare","category":"Calma","title":"No me canso","message":"No me canso de encontrar detalles tuyos que hacen que admirarte sea inevitable."},{"number":66,"letter":"A","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Admiración","title":"Ahora lo entiendo","message":"Ahora lo entiendo mejor: hay detalles que se vuelven grandes cuando nacen desde el corazón."},{"number":67,"letter":"Y","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Recuerdo","title":"Y no me pesa","message":"Y no me pesa quererte bonito; me pesa mas no decirlo cuando el corazón insiste."},{"number":68,"letter":"E","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Hogar","title":"Eres flor","message":"Eres flor de esas que no necesitan pedir atención para llenar de belleza el lugar."},{"number":69,"letter":"N","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Risa","title":"Nueve meses","message":"Nueve meses bastaron para que muchas cosas pequeñas se volvieran parte de una historia enorme."},{"number":70,"letter":"A","rarity":"Épica","rarityIcon":"💜","rarityClass":"epic","category":"Cuidado","title":"Acaricias días","message":"Acaricias días sin tocar nada, solo existiendo con esa forma tuya de estar en el mundo."},{"number":71,"letter":"Y","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Destino","title":"Y las flores","message":"Y las flores parecen entender mejor que yo como hablar de ti sin exagerar."},{"number":72,"letter":"E","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Promesa","title":"En mi memoria","message":"En mi memoria hay una versión de ti que siempre llega con luz suave."},{"number":73,"letter":"N","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Calma","title":"No es poco","message":"No es poco lo que significas; hay nombres que cambian el clima de una vida."},{"number":74,"letter":"A","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Admiración","title":"A veces vuelves","message":"A veces vuelves a mi mente como vuelve una canción que uno no quiere saltar."},{"number":75,"letter":"Y","rarity":"Rara","rarityIcon":"💙","rarityClass":"rare","category":"Recuerdo","title":"Y cada recuerdo","message":"Y cada recuerdo tiene un borde rosado cuando pasa por el lugar donde guardo tu nombre."},{"number":76,"letter":"E","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Hogar","title":"Eres hogar","message":"Eres hogar en pequeños momentos, de esos que caben en una conversacion y aún así abrigan."},{"number":77,"letter":"N","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Risa","title":"Necesito decirlo","message":"Necesito decirlo con calma: hay algo en ti que siempre vuelve a tocarme el corazón."},{"number":78,"letter":"A","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Cuidado","title":"Adoro tus gestos","message":"Adoro tus gestos pequeños, esos que tal vez no notas pero a mi me desarman."},{"number":79,"letter":"Y","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Destino","title":"Y me nace","message":"Y me nace aprender de ti, preguntarte, escucharte y mirar lo que a ti te importa."},{"number":80,"letter":"E","rarity":"Épica","rarityIcon":"💜","rarityClass":"epic","category":"Promesa","title":"Entiendo ahora","message":"Entiendo ahora que algunas personas se vuelven importantes sin hacer ruido, solo siendo ellas."},{"number":81,"letter":"N","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Calma","title":"No se compara","message":"No se compara la tranquilidad de sentir que alguien puede ser bonito incluso desde lejos."},{"number":82,"letter":"A","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Admiración","title":"Ahí guardo todo","message":"Ahí guardo todo: en una esquina tranquila donde tu recuerdo no estorba, acompaña."},{"number":83,"letter":"Y","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Recuerdo","title":"Y hay días","message":"Y hay días en los que una sola idea tuya me alcanza para sentirme menos lejos."},{"number":84,"letter":"E","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Hogar","title":"Eres bonita","message":"Eres bonita de muchas maneras, y cada una parece tener su propia carta."},{"number":85,"letter":"N","rarity":"Rara","rarityIcon":"💙","rarityClass":"rare","category":"Risa","title":"Nadie me avisa","message":"Nadie me avisa antes de extrañarte; simplemente pasa y mi dia cambia de color."},{"number":86,"letter":"A","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Cuidado","title":"A quien eres","message":"A quien eres le tengo admiracion, ternura y una paciencia que me nace sin esfuerzo."},{"number":87,"letter":"Y","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Destino","title":"Y la distancia","message":"Y la distancia no sabe lo terca que puede ser una ternura bien guardada."},{"number":88,"letter":"E","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Promesa","title":"En cada foto","message":"En cada foto te veo distinta y en todas me encantas como si fuera la primera vez."},{"number":89,"letter":"N","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Calma","title":"No cierro esta carta","message":"No cierro esta carta porque contigo siempre parece quedar otra frase por escribir."},{"number":90,"letter":"A","rarity":"Épica","rarityIcon":"💜","rarityClass":"epic","category":"Admiración","title":"aún con miedo","message":"aún con miedo, hay verdades que merecen salir porque quedarse guardadas pesa demasiado."},{"number":91,"letter":"Y","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Recuerdo","title":"Y el tiempo","message":"Y el tiempo tampoco entiende que hay personas que se quedan incluso cuando todo cambia."},{"number":92,"letter":"E","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Hogar","title":"Eres paciencia","message":"Eres paciencia para mi corazón cuando quiere decir mucho y no encuentra la forma."},{"number":93,"letter":"N","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Risa","title":"Naciste detalle","message":"Naciste detalle en mis días, de esos que no hacen ruido pero se vuelven imposibles de ignorar."},{"number":94,"letter":"A","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Cuidado","title":"A cada foto","message":"A cada foto tuya le encuentro una razon nueva para pensar que me encantas."},{"number":95,"letter":"Y","rarity":"Rara","rarityIcon":"💙","rarityClass":"rare","category":"Destino","title":"Y si me miras","message":"Y si me miras con esa forma tuya, soy menos fuerte y mas verdadero."},{"number":96,"letter":"E","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Promesa","title":"Este mazo","message":"Este mazo existe porque lo que siento por ti no cabia en una sola carta."},{"number":97,"letter":"N","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Calma","title":"No dejo de elegirte","message":"No dejo de elegirte en mis pensamientos suaves, en mis recuerdos favoritos y en mis ganas de cuidarte."},{"number":98,"letter":"A","rarity":"Común","rarityIcon":"🤍","rarityClass":"common","category":"Admiración","title":"A tu lado imaginado","message":"A tu lado imaginado las cosas simples parecen mas suaves, como si el mundo respirara mejor."},{"number":99,"letter":"Y","rarity":"Poco común","rarityIcon":"💚","rarityClass":"uncommon","category":"Recuerdo","title":"Y aqui queda","message":"Y aqui queda este mazo como prueba de que una sola carta nunca iba a ser suficiente."},{"number":100,"letter":"E","rarity":"Mítica","rarityIcon":"💖","rarityClass":"mythic","category":"Hogar","title":"Eternamente fácil","message":"Eternamente fácil me vuelvo contigo: me miras y soy tuyo, así de simple, así de cierto."}]</script>
+    <script src="script.js?v=20260701-palazos-cancion"></script>
+  </body>
+</html>
